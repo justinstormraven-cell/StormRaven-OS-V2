@@ -1,4 +1,4 @@
-# StormRavenOS
+# StormRaven OS
 
 This repository now includes a hardened PowerShell workflow in `scripts/ImageBuild.ps1` with the following security controls:
 
